@@ -1,3 +1,33 @@
+## [4.5.1] - 2026-12-18
+### Added
+- Publish to Open VSX (issue [#75](https://github.com/alefragnani/vscode-jenkins-status/issues/75))
+
+### Internal
+- Security Alert: terser (dependabot [PR #140](https://github.com/alefragnani/vscode-jenkins-status/pull/140))
+- Security Alert: cross-spawn (dependabot [PR #139](https://github.com/alefragnani/vscode-jenkins-status/pull/139))
+- Security Alert: serialize-javascript (dependabot [PR #138](https://github.com/alefragnani/vscode-jenkins-status/pull/138))
+- Security Alert: fast-uri (dependabot [PR #137](https://github.com/alefragnani/vscode-jenkins-status/pull/137))
+- Security Alert: serialize-javascript (dependabot [PR #136](https://github.com/alefragnani/vscode-jenkins-status/pull/136))
+- Security Alert: brace-expansion (dependabot [PR #135](https://github.com/alefragnani/vscode-jenkins-status/pull/135))
+- Security Alert: js-yaml (dependabot [PR #134](https://github.com/alefragnani/vscode-jenkins-status/pull/134))
+- Security Alert: serialize-javascript, terser-webpack-plugin and mocha (dependabot [PR #133](https://github.com/alefragnani/vscode-jenkins-status/pull/133))
+- Security Alert: brace-expansion (dependabot [PR #132](https://github.com/alefragnani/vscode-jenkins-status/pull/132))
+- Security Alert: browserslist (dependabot [PR #131](https://github.com/alefragnani/vscode-jenkins-status/pull/131))
+- Security Alert: fast-uri (dependabot [PR #130](https://github.com/alefragnani/vscode-jenkins-status/pull/130))
+- Security Alert: js-yaml (dependabot [PR #125](https://github.com/alefragnani/vscode-jenkins-status/pull/125))
+- Security Alert: fast-uri (dependabot [PR #124](https://github.com/alefragnani/vscode-jenkins-status/pull/124))
+- Security Alert: js-yaml (dependabot [PR #122](https://github.com/alefragnani/vscode-jenkins-status/pull/122))
+- Security Alert: fast-uri (dependabot [PR #121](https://github.com/alefragnani/vscode-jenkins-status/pull/121))
+- Security Alert: picomatch (dependabot [PR #120](https://github.com/alefragnani/vscode-jenkins-status/pull/120))
+- Security Alert: flatted (dependabot [PR #119](https://github.com/alefragnani/vscode-jenkins-status/pull/119))
+- Security Alert: minimatch (dependabot [PR #118](https://github.com/alefragnani/vscode-jenkins-status/pull/118))
+- Security Alert: ajv (dependabot [PR #116](https://github.com/alefragnani/vscode-jenkins-status/pull/116))
+- Security Alert: glob (dependabot [PR #114](https://github.com/alefragnani/vscode-jenkins-status/pull/114))
+- Security Alert: js-yaml (dependabot [PR #113](https://github.com/alefragnani/vscode-jenkins-status/pull/113))
+- Security Alert: serialize-javascript and mocha (dependabot [PR #106](https://github.com/alefragnani/vscode-jenkins-status/pull/106))
+- Security Alert: webpack (dependabot [PR #105](https://github.com/alefragnani/vscode-jenkins-status/pull/105))
+- Security Alert: braces (dependabot [PR #104](https://github.com/alefragnani/vscode-jenkins-status/pull/104))
+
 ## [4.5.0] - 2023-07-27
 ### Added
 - Localization (l10n) support (issue [#90](https://github.com/alefragnani/vscode-jenkins-status/issues/90))
