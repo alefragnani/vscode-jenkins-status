@@ -18,6 +18,33 @@ export class JenkinsStatusContentProvider implements ContentProvider {
     public provideChangeLog(): ChangeLogItem[] {
         const changeLog: ChangeLogItem[] = [];
 
+        changeLog.push({ kind: ChangeLogKind.VERSION, detail: { releaseNumber: "4.5.1", releaseDate: "December 2026" } });
+        changeLog.push({ kind: ChangeLogKind.NEW, detail: { message: "Publish to <b>Open VSX</b>", id: 75, kind: IssueKind.Issue } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: terser", id: 140, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: cross-spawn", id: 139, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: serialize-javascript", id: 138, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: fast-uri", id: 137, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: serialize-javascript", id: 136, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: brace-expansion", id: 135, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: js-yaml", id: 134, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: serialize-javascript, terser-webpack-plugin and mocha", id: 133, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: brace-expansion", id: 132, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: browserslist", id: 131, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: fast-uri", id: 130, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: js-yaml", id: 125, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: fast-uri", id: 124, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: js-yaml", id: 122, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: fast-uri", id: 121, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: picomatch", id: 120, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: flatted", id: 119, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: minimatch", id: 118, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: ajv", id: 116, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: glob", id: 114, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: js-yaml", id: 113, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: serialize-javascript and mocha", id: 106, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: webpack", id: 105, kind: IssueKind.PR, kudos: "dependabot" } });
+        changeLog.push({ kind: ChangeLogKind.INTERNAL, detail: { message: "Security Alert: braces", id: 104, kind: IssueKind.PR, kudos: "dependabot" } });
+
         changeLog.push({ kind: ChangeLogKind.VERSION, detail: { releaseNumber: "4.5.0", releaseDate: "June 2023" } });
         changeLog.push({
             kind: ChangeLogKind.NEW,
